@@ -38,7 +38,7 @@ h2{font-size:clamp(22px,6vw,32px);font-weight:800;margin-bottom:8px}
 .card strong{font-family:var(--display);font-size:clamp(19px,5.4vw,25px);font-weight:800;line-height:1.15;overflow-wrap:anywhere}
 .card span.t{font-size:16px;font-weight:500}
 .card span.go{font-weight:700}
-.c1{background:#22B26A}.c2{background:#6FD39A}.c3{background:#1FB5A8}.c4{background:#A48BF5}
+.c1{background:#22B26A}.c2{background:#6FD39A}.c3{background:#1FB5A8}.c4{background:#A48BF5}.c5{background:#1E3A8A;color:#fff}.c5:hover,.c5:focus-visible{box-shadow:6px 6px 0 var(--sun)}
 .about{background:#fff;border:2px solid var(--ink);border-left:10px solid var(--sun);border-radius:16px;padding:18px}
 .about p{margin-bottom:10px}.about p:last-child{margin-bottom:0}
 .about b{font-weight:700;background:linear-gradient(transparent 62%,rgba(77,168,240,.45) 62%)}
@@ -172,17 +172,26 @@ footer{padding:16px 0 26px;font-size:13px;opacity:.7;text-align:center}
       <span class="t">Как деньги пересекают границу: платёжные системы, цифровые валюты, клиринг.</span>
       <span class="go">Подробнее →</span>
     </a>
+    <a class="card c5" href="regions/">
+      <span class="num" aria-hidden="true">05</span>
+      <small>Экономика · 2 курс</small>
+      <strong>Экономика стран и регионов мира</strong>
+      <span class="t">Чем Китай отличается от Индии, а США от Европы: сравниваем модели экономик.</span>
+      <span class="go">Подробнее →</span>
+    </a>
   </div>
 </div></section>
 <section id="pick" class="rv"><div class="wrap">
   <h2>Какой спецкурс твой?</h2>
   <p class="lead">Выбери, где учишься, и мы подскажем курс.</p>
   <div class="tools" id="pk">
+    <button class="fb" type="button" data-p="e2">Экономика, 2 курс</button>
     <button class="fb" type="button" data-p="e">Экономика, 3 курс</button>
     <button class="fb" type="button" data-p="m">Менеджмент, 4 курс</button>
     <button class="fb" type="button" data-p="g">Магистратура</button>
   </div>
   <div class="res" id="res" aria-live="polite">
+    <div class="r" data-r="e2" hidden><b>Экономика стран и регионов мира</b><span>Курс по выбору для экономистов 2 курса.</span><a class="btn" href="regions/">Смотреть курс</a></div>
     <div class="r" data-r="e" hidden><b>Латинская Америка</b><span>Спецкурс для экономистов 3 курса.</span><a class="btn" href="https://alexmsu1514.github.io/latin-kurs/#economics">Смотреть курс</a></div>
     <div class="r" data-r="m" hidden><b>Латинская Америка</b><span>Спецкурс для менеджеров 4 курса.</span><a class="btn" href="https://alexmsu1514.github.io/latin-kurs/#management">Смотреть курс</a></div>
     <div class="r" data-r="g" hidden><b>Два курса на выбор</b><span>Международная конкурентоспособность или Международные платежи и расчёты.</span><a class="btn" href="competitiveness/">Конкурентоспособность</a> <a class="btn" href="payments/">Платежи и расчёты</a></div>
